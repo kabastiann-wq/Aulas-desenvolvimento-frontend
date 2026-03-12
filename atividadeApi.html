@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consumo de API - Músicas</title>
+    <link rel="stylesheet" href="atividadeApi.css">
+</head>
+<body>
+    <header>
+        <h1>Descubra Músicas na Playlist (Deezer API)</h1>
+        <input type="text" id="search-input" placeholder="Buscar música por título na playlist...">
+    </header>
+
+    <main>
+        <div id="loading-state" class="state-message">⏳ Carregando músicas...</div>
+        <div id="error-state" class="state-message hidden">❌ Ocorreu um erro ao buscar os dados.</div>
+        <div id="empty-state" class="state-message hidden">📭 Nenhuma música encontrada com esse nome.</div>
+
+        <div class="content-wrapper">
+            <section id="list-area">
+                <h2>Lista de Músicas</h2>
+                <ul id="music-list"></ul>
+            </section>
+
+            <section id="detail-area" class="hidden">
+                <h2>Detalhes da Música</h2>
+                <div id="music-detail-content"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="atividadeApi.js"></script>
+
+   <footer>
+    <p>© Desenvolvido por <strong> Karine </strong> - ADS 3ªfase 2026</p>
+   </footer>
+
+</body>
+</html>
